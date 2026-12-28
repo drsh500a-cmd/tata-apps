@@ -51,9 +51,9 @@
       "download": "https://github.com/drsh500a-cmd/tata-apps/raw/refs/heads/main/kalami-v14.apk"
     },
     "aswat": {
-      "latest": 12,
-      "minVersion": 12,
-      "download": "https://github.com/drsh500a-cmd/tata-apps/raw/refs/heads/main/aswat-tata-v12.apk"
+      "latest": 13,
+      "minVersion": 13,
+      "download": "https://github.com/drsh500a-cmd/tata-apps/raw/refs/heads/main/aswat-tata-v13.apk"
     },
     "tank": {
       "latest": 7,
