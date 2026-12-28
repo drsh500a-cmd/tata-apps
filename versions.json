@@ -1,0 +1,65 @@
+{
+  "apps": {
+    "tahmeel": {
+      "latest": 7,
+      "minVersion": 7,
+      "download": "https://github.com/drsh500a-cmd/tata-apps/raw/refs/heads/main/tahmeel-shamel-v7.apk"
+    },
+    "kids": {
+      "latest": 8,
+      "minVersion": 8,
+      "download": "https://github.com/drsh500a-cmd/tata-apps/raw/refs/heads/main/kids-learning-v8.apk"
+    },
+    "abqari": {
+      "latest": 4,
+      "minVersion": 4,
+      "download": "https://github.com/drsh500a-cmd/tata-apps/raw/refs/heads/main/abqari-saghir-v4.apk"
+    },
+    "runner": {
+      "latest": 9,
+      "minVersion": 9,
+      "download": "https://github.com/drsh500a-cmd/tata-apps/raw/refs/heads/main/endless-runner-v9.apk"
+    },
+    "alaab": {
+      "latest": 5,
+      "minVersion": 5,
+      "download": "https://github.com/drsh500a-cmd/tata-apps/raw/refs/heads/main/alaab-talum-v5.apk"
+    },
+    "translator": {
+      "latest": 6,
+      "minVersion": 6,
+      "download": "https://github.com/drsh500a-cmd/tata-apps/raw/refs/heads/main/translator-v6.apk"
+    },
+    "fawry": {
+      "latest": 6,
+      "minVersion": 6,
+      "download": "https://github.com/drsh500a-cmd/tata-apps/raw/refs/heads/main/translator-fawry-v6.apk"
+    },
+    "friends": {
+      "latest": 9,
+      "minVersion": 9,
+      "download": "https://github.com/drsh500a-cmd/tata-apps/raw/refs/heads/main/friends-support-v9.apk"
+    },
+    "manasik": {
+      "latest": 13,
+      "minVersion": 13,
+      "download": "https://github.com/drsh500a-cmd/tata-apps/raw/refs/heads/main/manasik-v13.apk"
+    },
+    "kalami": {
+      "latest": 14,
+      "minVersion": 14,
+      "download": "https://github.com/drsh500a-cmd/tata-apps/raw/refs/heads/main/kalami-v14.apk"
+    },
+    "aswat": {
+      "latest": 12,
+      "minVersion": 12,
+      "download": "https://github.com/drsh500a-cmd/tata-apps/raw/refs/heads/main/aswat-tata-v12.apk"
+    },
+    "tank": {
+      "latest": 7,
+      "minVersion": 7,
+      "download": "https://github.com/drsh500a-cmd/tata-apps/raw/refs/heads/main/tank-battle-v7.apk"
+    }
+  },
+  "revokedHashes": []
+}
