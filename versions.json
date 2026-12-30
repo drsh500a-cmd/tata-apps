@@ -61,9 +61,9 @@
       "download": "https://github.com/drsh500a-cmd/tata-apps/raw/refs/heads/main/tank-battle-v7.apk"
     },
     "studio": {
-      "latest": 5,
-      "minVersion": 5,
-      "download": "https://github.com/drsh500a-cmd/tata-apps/raw/refs/heads/main/studio-tata-v5.apk"
+      "latest": 6,
+      "minVersion": 6,
+      "download": "https://github.com/drsh500a-cmd/tata-apps/raw/refs/heads/main/studio-tata-v6.apk"
     }
   },
   "revokedHashes": []
